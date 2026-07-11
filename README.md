@@ -1,7 +1,7 @@
-Awesome idea — here’s a polished, recruiter-friendly GitHub Profile README you can use right away.
 
-````markdown name=README.md
-# Hi there, I'm Anisha Swarnkar 👋
+
+
+Hi there, I'm Anisha Swarnkar 👋
 
 🎓 **Computer Engineering Student**  
 💡 Passionate about building practical tech solutions through **AI/ML**, **Image Processing**, **Web Development**, and **Cloud Computing**.  
@@ -10,7 +10,7 @@ Awesome idea — here’s a polished, recruiter-friendly GitHub Profile README y
 
 ---
 
-## 🧰 Tech Stack
+🧰 Tech Stack
 
 ### Languages  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -30,7 +30,7 @@ Awesome idea — here’s a polished, recruiter-friendly GitHub Profile README y
 
 ---
 
-## 🎯 Areas of Interest
+ 🎯 Areas of Interest
 
 - 🤖 Artificial Intelligence & Machine Learning (AI/ML)  
 - 🖼️ Image Processing (IPPR)  
@@ -39,23 +39,23 @@ Awesome idea — here’s a polished, recruiter-friendly GitHub Profile README y
 
 ---
 
-## 📌 Featured Projects
+ 📌 Featured Projects
 
 ### 🥔 Potato Leaf Disease Detection using CNN & SVM
 Built a disease classification system for potato leaves using image-based machine learning models.  
 Implemented and compared **CNN** and **SVM** approaches to improve prediction accuracy and assist early detection.
 
-### 🏫 EduTrack – Smart Classroom Management System
+🏫 EduTrack – Smart Classroom Management System
 Developed a web-based classroom management platform to streamline academic operations like attendance, records, and communication.  
 Focused on usability, modular architecture, and efficient data handling.
 
-### 🏧 ATM Queue Simulation
+ 🏧 ATM Queue Simulation
 Designed and implemented a queue simulation model to analyze ATM service efficiency.  
 Studied waiting time behavior and queue dynamics under different load conditions.
 
 ---
 
-## 📊 GitHub Stats
+ 📊 GitHub Stats
 
 ![Anisha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anishaswarnkar21&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anishaswarnkar21&layout=compact&theme=tokyonight&hide_border=true)
@@ -63,16 +63,12 @@ Studied waiting time behavior and queue dynamics under different load conditions
 
 ---
 
-## 🤝 Let's Connect
+ 🤝 Let's Connect
 
 I’m always open to learning, collaborating, and internship opportunities in software development, AI/ML, and cloud-based solutions.  
 Feel free to explore my repositories and connect!
 
-<!-- Optional: Add your LinkedIn/email below -->
-<!-- LinkedIn: https://linkedin.com/in/your-link -->
-<!-- Email: your.email@example.com -->
-````
 
-If you want, I can also generate:
-1) a **minimal one-screen version** (very concise), or  
-2) a **premium version** with animated typing header, profile views counter, and pinned-project cards.
+
+
+
